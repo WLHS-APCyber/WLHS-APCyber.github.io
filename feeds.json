@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-01T08:34:16.733449+00:00",
+  "updated": "2026-12-01T12:37:01.770441+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+          "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+          "pubDate": "2026-12-01T11:33:30+00:00"
+        },
+        {
+          "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+          "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+          "pubDate": "2026-12-01T10:23:27+00:00"
+        },
+        {
+          "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+          "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+          "pubDate": "2026-12-01T09:37:01+00:00"
+        },
         {
           "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
           "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
@@ -18,21 +33,6 @@
           "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
           "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
           "pubDate": "2026-12-01T06:20:22+00:00"
-        },
-        {
-          "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-          "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-          "pubDate": "2026-12-01T05:27:31+00:00"
-        },
-        {
-          "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-          "pubDate": "2026-12-01T05:10:24+00:00"
-        },
-        {
-          "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-          "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-          "pubDate": "2026-12-01T02:29:47+00:00"
         }
       ]
     },
