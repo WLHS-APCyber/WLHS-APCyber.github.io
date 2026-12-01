@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-01T06:42:47.396650+00:00",
+  "updated": "2026-12-01T08:34:16.733449+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+          "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+          "pubDate": "2026-12-01T07:38:25+00:00"
+        },
+        {
+          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+          "pubDate": "2026-12-01T06:26:48+00:00"
+        },
+        {
+          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "pubDate": "2026-12-01T06:20:22+00:00"
+        },
         {
           "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
           "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
@@ -18,21 +33,6 @@
           "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
           "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
           "pubDate": "2026-12-01T02:29:47+00:00"
-        },
-        {
-          "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-          "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-          "pubDate": "2026-11-30T17:53:41+00:00"
-        },
-        {
-          "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-          "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-          "pubDate": "2026-11-30T16:38:52+00:00"
-        },
-        {
-          "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-          "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-          "pubDate": "2026-11-30T16:02:56+00:00"
         }
       ]
     },
