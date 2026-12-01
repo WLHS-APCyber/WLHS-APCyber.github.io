@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-01T12:37:01.770441+00:00",
+  "updated": "2026-12-01T14:26:26.910239+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+          "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+          "pubDate": "2026-12-01T12:36:27+00:00"
+        },
         {
           "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
           "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
@@ -28,11 +33,6 @@
           "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
           "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
           "pubDate": "2026-12-01T06:26:48+00:00"
-        },
-        {
-          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-          "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-          "pubDate": "2026-12-01T06:20:22+00:00"
         }
       ]
     },
