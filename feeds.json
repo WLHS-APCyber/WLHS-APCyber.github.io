@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-01T14:26:26.910239+00:00",
+  "updated": "2026-12-01T16:29:27.689585+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+          "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+          "pubDate": "2026-12-01T15:40:23+00:00"
+        },
         {
           "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
           "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
@@ -28,11 +33,6 @@
           "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
           "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
           "pubDate": "2026-12-01T07:38:25+00:00"
-        },
-        {
-          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-          "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-          "pubDate": "2026-12-01T06:26:48+00:00"
         }
       ]
     },
