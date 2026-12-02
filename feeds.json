@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-02T08:32:36.845946+00:00",
+  "updated": "2026-12-02T10:28:12.558079+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+          "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+          "pubDate": "2026-12-02T09:26:17+00:00"
+        },
         {
           "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
           "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
@@ -28,11 +33,6 @@
           "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
           "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
           "pubDate": "2026-12-01T12:36:27+00:00"
-        },
-        {
-          "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-          "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-          "pubDate": "2026-12-01T11:33:30+00:00"
         }
       ]
     },
