@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-02T12:37:16.650450+00:00",
+  "updated": "2026-12-02T16:29:36.675492+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+          "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "pubDate": "2026-12-02T14:57:04+00:00"
+        },
+        {
+          "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+          "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+          "pubDate": "2026-12-02T13:30:23+00:00"
+        },
         {
           "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
           "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
@@ -23,16 +33,6 @@
           "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
           "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
           "pubDate": "2026-12-01T16:50:26+00:00"
-        },
-        {
-          "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-          "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-          "pubDate": "2026-12-01T16:31:45+00:00"
-        },
-        {
-          "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-          "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-          "pubDate": "2026-12-01T15:40:23+00:00"
         }
       ]
     },
