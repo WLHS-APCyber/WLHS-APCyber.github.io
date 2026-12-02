@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:32:14.159340+00:00",
+  "updated": "2026-12-02T06:42:12.596836+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -40,6 +40,11 @@
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
         {
+          "title": "ARTE - 576,724 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/ARTE",
+          "pubDate": "2026-12-02T05:03:09+00:00"
+        },
+        {
           "title": "Decathlon - 137,535 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Decathlon",
           "pubDate": "2026-11-29T23:50:14+00:00"
@@ -63,11 +68,6 @@
           "title": "CastleRAT - 430,557 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/CastleRAT",
           "pubDate": "2026-11-13T05:41:32+00:00"
-        },
-        {
-          "title": "YouHack - 7,160,849 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/YouHack",
-          "pubDate": "2026-11-11T07:29:19+00:00"
         }
       ]
     }
