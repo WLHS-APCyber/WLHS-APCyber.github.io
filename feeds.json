@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-02T06:42:12.596836+00:00",
+  "updated": "2026-12-02T08:32:36.845946+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+          "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+          "pubDate": "2026-12-02T06:22:12+00:00"
+        },
         {
           "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
           "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
@@ -28,17 +33,17 @@
           "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
           "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
           "pubDate": "2026-12-01T11:33:30+00:00"
-        },
-        {
-          "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-          "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-          "pubDate": "2026-12-01T10:23:27+00:00"
         }
       ]
     },
     "hibp": {
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
+        {
+          "title": "BreachForums (2026) - 711,462 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/BreachForums2026",
+          "pubDate": "2026-12-02T06:50:23+00:00"
+        },
         {
           "title": "ARTE - 576,724 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/ARTE",
@@ -63,11 +68,6 @@
           "title": "Careers360 - 3,609,421 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Careers360",
           "pubDate": "2026-11-20T03:44:54+00:00"
-        },
-        {
-          "title": "CastleRAT - 430,557 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/CastleRAT",
-          "pubDate": "2026-11-13T05:41:32+00:00"
         }
       ]
     }
