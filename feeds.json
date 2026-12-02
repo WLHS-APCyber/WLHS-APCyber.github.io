@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:33:31.163827+00:00",
+  "updated": "2026-12-02T20:27:53.115890+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -40,6 +40,11 @@
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
         {
+          "title": "LifeStance - 1,683,676 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/LifeStance",
+          "pubDate": "2026-12-02T20:04:17+00:00"
+        },
+        {
           "title": "BreachForums (2026) - 711,462 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/BreachForums2026",
           "pubDate": "2026-12-02T06:50:23+00:00"
@@ -63,11 +68,6 @@
           "title": "Too Lost - 724,323 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/TooLost",
           "pubDate": "2026-11-20T19:17:16+00:00"
-        },
-        {
-          "title": "Careers360 - 3,609,421 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/Careers360",
-          "pubDate": "2026-11-20T03:44:54+00:00"
         }
       ]
     }
