@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-03T16:30:09.002749+00:00",
+  "updated": "2026-12-03T18:30:34.601769+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+          "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+          "pubDate": "2026-12-03T17:43:10+00:00"
+        },
+        {
+          "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+          "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+          "pubDate": "2026-12-03T17:24:41+00:00"
+        },
+        {
+          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+          "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+          "pubDate": "2026-12-03T17:04:49+00:00"
+        },
         {
           "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
           "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
@@ -18,21 +33,6 @@
           "title": "Patches Take Weeks, Here's What to Do Until Then",
           "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
           "pubDate": "2026-12-03T12:03:32+00:00"
-        },
-        {
-          "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-          "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-          "pubDate": "2026-12-03T09:33:45+00:00"
-        },
-        {
-          "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-          "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-          "pubDate": "2026-12-03T08:56:46+00:00"
-        },
-        {
-          "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-          "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-          "pubDate": "2026-12-03T07:03:36+00:00"
         }
       ]
     },
