@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-03T10:28:43.692095+00:00",
+  "updated": "2026-12-03T12:37:07.072328+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Patches Take Weeks, Here's What to Do Until Then",
+          "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+          "pubDate": "2026-12-03T12:03:32+00:00"
+        },
         {
           "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
           "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
@@ -28,11 +33,6 @@
           "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
           "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
           "pubDate": "2026-12-03T05:44:47+00:00"
-        },
-        {
-          "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-          "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-          "pubDate": "2026-12-02T15:30:43+00:00"
         }
       ]
     },
