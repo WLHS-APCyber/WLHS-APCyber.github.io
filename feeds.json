@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-03T12:37:07.072328+00:00",
+  "updated": "2026-12-03T14:29:25.483513+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+          "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+          "pubDate": "2026-12-03T12:34:55+00:00"
+        },
         {
           "title": "Patches Take Weeks, Here's What to Do Until Then",
           "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
@@ -28,11 +33,6 @@
           "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
           "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
           "pubDate": "2026-12-03T06:44:42+00:00"
-        },
-        {
-          "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-          "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-          "pubDate": "2026-12-03T05:44:47+00:00"
         }
       ]
     },
