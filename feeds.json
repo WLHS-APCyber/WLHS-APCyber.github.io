@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-02T20:27:53.115890+00:00",
+  "updated": "2026-12-03T06:43:23.342198+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+          "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+          "pubDate": "2026-12-03T05:44:47+00:00"
+        },
         {
           "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
           "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
@@ -28,11 +33,6 @@
           "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
           "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
           "pubDate": "2026-12-02T09:26:17+00:00"
-        },
-        {
-          "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-          "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-          "pubDate": "2026-12-02T06:22:12+00:00"
         }
       ]
     },
