@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-03T14:29:25.483513+00:00",
+  "updated": "2026-12-03T16:30:09.002749+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+          "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+          "pubDate": "2026-12-03T14:13:09+00:00"
+        },
         {
           "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
           "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
@@ -28,11 +33,6 @@
           "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
           "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
           "pubDate": "2026-12-03T07:03:36+00:00"
-        },
-        {
-          "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-          "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-          "pubDate": "2026-12-03T06:44:42+00:00"
         }
       ]
     },
