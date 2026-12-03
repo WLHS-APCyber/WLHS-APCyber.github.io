@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-03T18:30:34.601769+00:00",
+  "updated": "2026-12-03T22:26:21.750712+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+          "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+          "pubDate": "2026-12-03T18:23:43+00:00"
+        },
+        {
+          "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+          "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+          "pubDate": "2026-12-03T17:45:35+00:00"
+        },
         {
           "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
           "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
@@ -23,16 +33,6 @@
           "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
           "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
           "pubDate": "2026-12-03T14:13:09+00:00"
-        },
-        {
-          "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-          "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-          "pubDate": "2026-12-03T12:34:55+00:00"
-        },
-        {
-          "title": "Patches Take Weeks, Here's What to Do Until Then",
-          "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-          "pubDate": "2026-12-03T12:03:32+00:00"
         }
       ]
     },
