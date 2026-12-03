@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-03T08:34:36.856706+00:00",
+  "updated": "2026-12-03T10:28:43.692095+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+          "pubDate": "2026-12-03T09:33:45+00:00"
+        },
+        {
+          "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+          "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+          "pubDate": "2026-12-03T08:56:46+00:00"
+        },
         {
           "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
           "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
@@ -23,16 +33,6 @@
           "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
           "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
           "pubDate": "2026-12-02T15:30:43+00:00"
-        },
-        {
-          "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-          "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-          "pubDate": "2026-12-02T14:57:04+00:00"
-        },
-        {
-          "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-          "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-          "pubDate": "2026-12-02T13:30:23+00:00"
         }
       ]
     },
