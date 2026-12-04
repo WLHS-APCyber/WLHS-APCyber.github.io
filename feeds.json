@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-03T22:26:21.750712+00:00",
+  "updated": "2026-12-04T06:31:23.227144+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+          "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+          "pubDate": "2026-12-04T04:19:14+00:00"
+        },
         {
           "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
           "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
@@ -28,11 +33,6 @@
           "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
           "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
           "pubDate": "2026-12-03T17:04:49+00:00"
-        },
-        {
-          "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-          "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-          "pubDate": "2026-12-03T14:13:09+00:00"
         }
       ]
     },
