@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-04T08:25:08.140079+00:00",
+  "updated": "2026-12-04T12:27:54.516149+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+          "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+          "pubDate": "2026-12-04T12:02:04+00:00"
+        },
+        {
+          "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+          "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+          "pubDate": "2026-12-04T11:36:14+00:00"
+        },
+        {
+          "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+          "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+          "pubDate": "2026-12-04T11:01:47+00:00"
+        },
+        {
+          "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+          "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+          "pubDate": "2026-12-04T09:56:39+00:00"
+        },
         {
           "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
           "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
@@ -13,26 +33,6 @@
           "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
           "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
           "pubDate": "2026-12-04T07:08:57+00:00"
-        },
-        {
-          "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-          "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-          "pubDate": "2026-12-04T04:19:14+00:00"
-        },
-        {
-          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-          "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-          "pubDate": "2026-12-03T18:23:43+00:00"
-        },
-        {
-          "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-          "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-          "pubDate": "2026-12-03T17:45:35+00:00"
-        },
-        {
-          "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-          "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-          "pubDate": "2026-12-03T17:43:10+00:00"
         }
       ]
     },
