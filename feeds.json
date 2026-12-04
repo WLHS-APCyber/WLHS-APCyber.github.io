@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-04T06:31:23.227144+00:00",
+  "updated": "2026-12-04T08:25:08.140079+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+          "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+          "pubDate": "2026-12-04T07:26:58+00:00"
+        },
+        {
+          "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+          "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+          "pubDate": "2026-12-04T07:08:57+00:00"
+        },
         {
           "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
           "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
@@ -23,16 +33,6 @@
           "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
           "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
           "pubDate": "2026-12-03T17:43:10+00:00"
-        },
-        {
-          "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-          "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-          "pubDate": "2026-12-03T17:24:41+00:00"
-        },
-        {
-          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-          "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-          "pubDate": "2026-12-03T17:04:49+00:00"
         }
       ]
     },
