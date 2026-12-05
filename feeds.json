@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-04T18:25:16.786378+00:00",
+  "updated": "2026-12-05T06:29:10.868902+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "pubDate": "2026-12-05T05:51:09+00:00"
+        },
         {
           "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
           "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
@@ -28,11 +33,6 @@
           "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
           "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
           "pubDate": "2026-12-04T09:56:39+00:00"
-        },
-        {
-          "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-          "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-          "pubDate": "2026-12-04T07:26:58+00:00"
         }
       ]
     },
