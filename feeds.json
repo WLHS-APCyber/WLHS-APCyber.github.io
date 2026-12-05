@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-05T06:29:10.868902+00:00",
+  "updated": "2026-12-05T08:22:38.295241+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+          "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+          "pubDate": "2026-12-05T05:55:22+00:00"
+        },
         {
           "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
           "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
@@ -28,11 +33,6 @@
           "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
           "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
           "pubDate": "2026-12-04T11:01:47+00:00"
-        },
-        {
-          "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-          "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-          "pubDate": "2026-12-04T09:56:39+00:00"
         }
       ]
     },
