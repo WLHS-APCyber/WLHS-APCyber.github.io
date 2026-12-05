@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-05T18:22:21.723086+00:00",
+  "updated": "2026-12-05T20:20:50.604234+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "pubDate": "2026-12-05T18:12:30+00:00"
+        },
         {
           "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
           "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -28,11 +33,6 @@
           "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
           "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
           "pubDate": "2026-12-05T05:55:22+00:00"
-        },
-        {
-          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-          "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-          "pubDate": "2026-12-05T05:51:09+00:00"
         }
       ]
     },
