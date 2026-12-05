@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-05T12:25:17.906584+00:00",
+  "updated": "2026-12-05T18:22:21.723086+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+          "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+          "pubDate": "2026-12-05T17:28:53+00:00"
+        },
         {
           "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
           "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -28,11 +33,6 @@
           "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
           "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
           "pubDate": "2026-12-05T05:51:09+00:00"
-        },
-        {
-          "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-          "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-          "pubDate": "2026-12-04T16:16:11+00:00"
         }
       ]
     },
