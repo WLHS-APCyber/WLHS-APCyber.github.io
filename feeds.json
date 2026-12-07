@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-07T18:25:15.888941+00:00",
+  "updated": "2026-12-07T20:21:24.882026+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+          "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+          "pubDate": "2026-12-07T17:50:04+00:00"
+        },
         {
           "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
           "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
@@ -28,11 +33,6 @@
           "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
           "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
           "pubDate": "2026-12-07T08:28:10+00:00"
-        },
-        {
-          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-          "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-          "pubDate": "2026-12-07T06:16:21+00:00"
         }
       ]
     },
