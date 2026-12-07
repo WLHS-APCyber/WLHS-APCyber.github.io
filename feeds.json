@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-07T16:23:03.825805+00:00",
+  "updated": "2026-12-07T18:25:15.888941+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+          "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+          "pubDate": "2026-12-07T16:12:42+00:00"
+        },
         {
           "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
           "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
@@ -28,11 +33,6 @@
           "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
           "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
           "pubDate": "2026-12-07T06:16:21+00:00"
-        },
-        {
-          "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-          "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-          "pubDate": "2026-12-07T05:42:14+00:00"
         }
       ]
     },
