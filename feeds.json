@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-07T10:22:06.109946+00:00",
+  "updated": "2026-12-07T12:27:54.205241+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+          "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+          "pubDate": "2026-12-07T11:39:40+00:00"
+        },
         {
           "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
           "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
@@ -28,11 +33,6 @@
           "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
           "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
           "pubDate": "2026-12-05T17:28:53+00:00"
-        },
-        {
-          "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-          "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-          "pubDate": "2026-12-05T11:17:01+00:00"
         }
       ]
     },
