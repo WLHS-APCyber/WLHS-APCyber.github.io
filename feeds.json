@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-05T20:20:50.604234+00:00",
+  "updated": "2026-12-07T08:27:43.535271+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "pubDate": "2026-12-07T06:16:21+00:00"
+        },
+        {
+          "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+          "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+          "pubDate": "2026-12-07T05:42:14+00:00"
+        },
         {
           "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
           "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
@@ -23,22 +33,17 @@
           "title": "The State of Cybersecurity in the Age of AI",
           "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
           "pubDate": "2026-12-05T11:16:48+00:00"
-        },
-        {
-          "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-          "pubDate": "2026-12-05T11:04:59+00:00"
-        },
-        {
-          "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-          "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-          "pubDate": "2026-12-05T05:55:22+00:00"
         }
       ]
     },
     "hibp": {
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
+        {
+          "title": "DoorDash (2026) - 273,905,108 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/DoorDash2026",
+          "pubDate": "2026-12-07T06:46:10+00:00"
+        },
         {
           "title": "LifeStance - 1,683,676 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/LifeStance",
@@ -63,11 +68,6 @@
           "title": "Bromcom - 355,051 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Bromcom",
           "pubDate": "2026-11-23T06:36:04+00:00"
-        },
-        {
-          "title": "Too Lost - 724,323 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/TooLost",
-          "pubDate": "2026-11-20T19:17:16+00:00"
         }
       ]
     }
