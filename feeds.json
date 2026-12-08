@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-08T14:22:32.176780+00:00",
+  "updated": "2026-12-08T20:21:50.543238+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+          "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+          "pubDate": "2026-12-08T16:41:03+00:00"
+        },
+        {
+          "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+          "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+          "pubDate": "2026-12-08T13:31:48+00:00"
+        },
+        {
+          "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+          "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+          "pubDate": "2026-12-08T12:50:20+00:00"
+        },
         {
           "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
           "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
@@ -18,21 +33,6 @@
           "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
           "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
           "pubDate": "2026-12-08T10:49:13+00:00"
-        },
-        {
-          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-          "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-          "pubDate": "2026-12-08T08:48:17+00:00"
-        },
-        {
-          "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-          "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-          "pubDate": "2026-12-08T07:44:42+00:00"
-        },
-        {
-          "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-          "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-          "pubDate": "2026-12-08T06:10:57+00:00"
         }
       ]
     },
