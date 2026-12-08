@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-07T20:21:24.882026+00:00",
+  "updated": "2026-12-08T10:22:05.156566+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+          "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+          "pubDate": "2026-12-08T08:48:17+00:00"
+        },
+        {
+          "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+          "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+          "pubDate": "2026-12-08T07:44:42+00:00"
+        },
+        {
+          "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+          "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+          "pubDate": "2026-12-08T06:10:57+00:00"
+        },
         {
           "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
           "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
@@ -18,21 +33,6 @@
           "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
           "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
           "pubDate": "2026-12-07T13:44:30+00:00"
-        },
-        {
-          "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-          "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-          "pubDate": "2026-12-07T12:56:26+00:00"
-        },
-        {
-          "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-          "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-          "pubDate": "2026-12-07T11:39:40+00:00"
-        },
-        {
-          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-          "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-          "pubDate": "2026-12-07T08:28:10+00:00"
         }
       ]
     },
