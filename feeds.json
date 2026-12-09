@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-09T12:33:10.740287+00:00",
+  "updated": "2026-12-09T14:26:19.520247+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+          "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+          "pubDate": "2026-12-09T12:40:00+00:00"
+        },
         {
           "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
           "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
@@ -28,11 +33,6 @@
           "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
           "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
           "pubDate": "2026-12-09T06:42:54+00:00"
-        },
-        {
-          "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-          "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-          "pubDate": "2026-12-09T06:22:36+00:00"
         }
       ]
     },
