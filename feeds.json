@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-08T20:21:50.543238+00:00",
+  "updated": "2026-12-09T06:37:28.725908+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+          "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+          "pubDate": "2026-12-09T04:52:38+00:00"
+        },
         {
           "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
           "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
@@ -28,11 +33,6 @@
           "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
           "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
           "pubDate": "2026-12-08T11:20:18+00:00"
-        },
-        {
-          "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-          "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-          "pubDate": "2026-12-08T10:49:13+00:00"
         }
       ]
     },
