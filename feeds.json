@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-09T08:30:04.344421+00:00",
+  "updated": "2026-12-09T12:33:10.740287+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+          "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+          "pubDate": "2026-12-09T11:30:00+00:00"
+        },
+        {
+          "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+          "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+          "pubDate": "2026-12-09T11:26:24+00:00"
+        },
+        {
+          "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+          "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+          "pubDate": "2026-12-09T11:07:42+00:00"
+        },
         {
           "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
           "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
@@ -18,21 +33,6 @@
           "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
           "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
           "pubDate": "2026-12-09T06:22:36+00:00"
-        },
-        {
-          "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-          "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-          "pubDate": "2026-12-09T06:22:09+00:00"
-        },
-        {
-          "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-          "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-          "pubDate": "2026-12-09T04:52:38+00:00"
-        },
-        {
-          "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-          "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-          "pubDate": "2026-12-08T16:41:03+00:00"
         }
       ]
     },
