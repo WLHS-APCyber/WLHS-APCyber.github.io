@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-09T16:27:04.359213+00:00",
+  "updated": "2026-12-09T20:23:56.962603+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+          "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+          "pubDate": "2026-12-09T17:28:54+00:00"
+        },
         {
           "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
           "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
@@ -28,11 +33,6 @@
           "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
           "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
           "pubDate": "2026-12-09T11:26:24+00:00"
-        },
-        {
-          "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-          "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-          "pubDate": "2026-12-09T11:07:42+00:00"
         }
       ]
     },
