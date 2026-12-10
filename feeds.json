@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-10T12:33:35.757839+00:00",
+  "updated": "2026-12-10T16:24:46.038495+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+          "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+          "pubDate": "2026-12-10T14:00:57+00:00"
+        },
         {
           "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
           "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
@@ -28,11 +33,6 @@
           "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
           "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
           "pubDate": "2026-12-10T06:25:53+00:00"
-        },
-        {
-          "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-          "pubDate": "2026-12-10T06:20:08+00:00"
         }
       ]
     },
