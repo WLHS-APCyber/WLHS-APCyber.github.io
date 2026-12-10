@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-09T20:23:56.962603+00:00",
+  "updated": "2026-12-10T06:37:51.695750+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+          "pubDate": "2026-12-10T06:20:08+00:00"
+        },
         {
           "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
           "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
@@ -28,11 +33,6 @@
           "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
           "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
           "pubDate": "2026-12-09T11:30:00+00:00"
-        },
-        {
-          "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-          "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-          "pubDate": "2026-12-09T11:26:24+00:00"
         }
       ]
     },
