@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-10T06:37:51.695750+00:00",
+  "updated": "2026-12-10T08:30:22.404933+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+          "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+          "pubDate": "2026-12-10T07:27:01+00:00"
+        },
+        {
+          "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+          "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+          "pubDate": "2026-12-10T06:41:22+00:00"
+        },
+        {
+          "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+          "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+          "pubDate": "2026-12-10T06:25:53+00:00"
+        },
         {
           "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
@@ -18,21 +33,6 @@
           "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
           "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
           "pubDate": "2026-12-09T14:54:01+00:00"
-        },
-        {
-          "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-          "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-          "pubDate": "2026-12-09T14:27:04+00:00"
-        },
-        {
-          "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-          "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-          "pubDate": "2026-12-09T12:40:00+00:00"
-        },
-        {
-          "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-          "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-          "pubDate": "2026-12-09T11:30:00+00:00"
         }
       ]
     },
