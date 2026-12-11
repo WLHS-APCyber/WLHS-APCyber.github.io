@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-11T10:25:10.283790+00:00",
+  "updated": "2026-12-11T14:26:32.825839+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+          "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+          "pubDate": "2026-12-11T13:37:18+00:00"
+        },
+        {
+          "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+          "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+          "pubDate": "2026-12-11T12:40:00+00:00"
+        },
+        {
+          "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+          "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+          "pubDate": "2026-12-11T12:00:03+00:00"
+        },
         {
           "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
           "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
@@ -18,21 +33,6 @@
           "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
           "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
           "pubDate": "2026-12-11T07:19:57+00:00"
-        },
-        {
-          "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-          "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-          "pubDate": "2026-12-11T07:06:30+00:00"
-        },
-        {
-          "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-          "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-          "pubDate": "2026-12-11T06:35:13+00:00"
-        },
-        {
-          "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-          "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-          "pubDate": "2026-12-11T05:03:54+00:00"
         }
       ]
     },
