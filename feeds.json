@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:23:51.946480+00:00",
+  "updated": "2026-12-11T00:46:34.551190+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -40,6 +40,11 @@
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
         {
+          "title": "BreachForums (breached.st) - 330,428 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
+          "pubDate": "2026-12-10T22:12:44+00:00"
+        },
+        {
           "title": "DoorDash (2026) - 273,905,108 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/DoorDash2026",
           "pubDate": "2026-12-07T06:46:10+00:00"
@@ -63,11 +68,6 @@
           "title": "Decathlon - 137,535 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Decathlon",
           "pubDate": "2026-11-29T23:50:14+00:00"
-        },
-        {
-          "title": "Bromcom - 355,051 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/Bromcom",
-          "pubDate": "2026-11-23T06:36:04+00:00"
         }
       ]
     }
