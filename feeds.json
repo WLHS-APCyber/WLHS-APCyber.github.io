@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-11T00:46:34.551190+00:00",
+  "updated": "2026-12-11T06:37:41.364839+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+          "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "pubDate": "2026-12-11T05:03:54+00:00"
+        },
         {
           "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
           "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
@@ -28,11 +33,6 @@
           "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
           "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
           "pubDate": "2026-12-10T16:23:21+00:00"
-        },
-        {
-          "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-          "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-          "pubDate": "2026-12-10T14:00:57+00:00"
         }
       ]
     },
