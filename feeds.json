@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-11T14:26:32.825839+00:00",
+  "updated": "2026-12-11T18:28:25.832023+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+          "pubDate": "2026-12-11T16:41:37+00:00"
+        },
         {
           "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
           "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
@@ -28,11 +33,6 @@
           "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
           "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
           "pubDate": "2026-12-11T08:13:21+00:00"
-        },
-        {
-          "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-          "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-          "pubDate": "2026-12-11T07:19:57+00:00"
         }
       ]
     },
