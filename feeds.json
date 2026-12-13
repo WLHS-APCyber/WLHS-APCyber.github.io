@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-12T18:26:36.331934+00:00",
+  "updated": "2026-12-13T08:28:20.088680+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+          "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+          "pubDate": "2026-12-13T06:14:43+00:00"
+        },
         {
           "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
           "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
@@ -28,11 +33,6 @@
           "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
           "pubDate": "2026-12-11T16:41:37+00:00"
-        },
-        {
-          "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-          "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-          "pubDate": "2026-12-11T13:37:18+00:00"
         }
       ]
     },
