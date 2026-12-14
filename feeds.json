@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-14T12:33:27.927896+00:00",
+  "updated": "2026-12-14T14:27:57.537767+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+          "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+          "pubDate": "2026-12-14T13:16:33+00:00"
+        },
+        {
+          "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+          "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+          "pubDate": "2026-12-14T13:16:08+00:00"
+        },
         {
           "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
           "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
@@ -23,16 +33,6 @@
           "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
           "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
           "pubDate": "2026-12-14T09:28:23+00:00"
-        },
-        {
-          "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-          "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-          "pubDate": "2026-12-14T07:57:25+00:00"
-        },
-        {
-          "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-          "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-          "pubDate": "2026-12-14T07:48:35+00:00"
         }
       ]
     },
