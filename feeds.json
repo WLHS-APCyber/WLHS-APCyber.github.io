@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-14T10:26:16.487769+00:00",
+  "updated": "2026-12-14T12:33:27.927896+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+          "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+          "pubDate": "2026-12-14T11:40:03+00:00"
+        },
+        {
+          "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+          "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+          "pubDate": "2026-12-14T10:59:08+00:00"
+        },
         {
           "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
           "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
@@ -23,16 +33,6 @@
           "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
           "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
           "pubDate": "2026-12-14T07:48:35+00:00"
-        },
-        {
-          "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-          "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-          "pubDate": "2026-12-13T06:14:43+00:00"
-        },
-        {
-          "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-          "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-          "pubDate": "2026-12-12T11:48:35+00:00"
         }
       ]
     },
