@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-15T12:32:42.127536+00:00",
+  "updated": "2026-12-15T14:26:21.325201+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+          "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+          "pubDate": "2026-12-15T12:40:00+00:00"
+        },
+        {
+          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+          "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+          "pubDate": "2026-12-15T12:35:00+00:00"
+        },
         {
           "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
           "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
@@ -23,16 +33,6 @@
           "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
           "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
           "pubDate": "2026-12-14T17:01:55+00:00"
-        },
-        {
-          "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-          "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-          "pubDate": "2026-12-14T16:52:05+00:00"
-        },
-        {
-          "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-          "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-          "pubDate": "2026-12-14T15:37:39+00:00"
         }
       ]
     },
