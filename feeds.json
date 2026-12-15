@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-15T16:28:00.656809+00:00",
+  "updated": "2026-12-15T18:29:26.069299+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+          "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+          "pubDate": "2026-12-15T16:22:43+00:00"
+        },
+        {
+          "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+          "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+          "pubDate": "2026-12-15T16:10:25+00:00"
+        },
         {
           "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
           "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
@@ -23,16 +33,6 @@
           "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
           "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
           "pubDate": "2026-12-15T11:00:00+00:00"
-        },
-        {
-          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-          "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-          "pubDate": "2026-12-15T09:27:30+00:00"
-        },
-        {
-          "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-          "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-          "pubDate": "2026-12-15T08:46:42+00:00"
         }
       ]
     },
