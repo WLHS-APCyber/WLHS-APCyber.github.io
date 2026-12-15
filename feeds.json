@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-14T18:26:55.060447+00:00",
+  "updated": "2026-12-15T10:24:57.993927+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+          "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+          "pubDate": "2026-12-15T09:27:30+00:00"
+        },
+        {
+          "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+          "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+          "pubDate": "2026-12-15T08:46:42+00:00"
+        },
         {
           "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
           "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
@@ -23,16 +33,6 @@
           "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
           "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
           "pubDate": "2026-12-14T13:16:33+00:00"
-        },
-        {
-          "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-          "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-          "pubDate": "2026-12-14T13:16:08+00:00"
-        },
-        {
-          "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-          "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-          "pubDate": "2026-12-14T11:40:03+00:00"
         }
       ]
     },
