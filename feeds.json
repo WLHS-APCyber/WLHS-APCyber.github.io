@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-15T10:24:57.993927+00:00",
+  "updated": "2026-12-15T12:32:42.127536+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+          "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+          "pubDate": "2026-12-15T11:00:00+00:00"
+        },
         {
           "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
           "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
@@ -28,11 +33,6 @@
           "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
           "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
           "pubDate": "2026-12-14T15:37:39+00:00"
-        },
-        {
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-          "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-          "pubDate": "2026-12-14T13:16:33+00:00"
         }
       ]
     },
