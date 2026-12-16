@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-16T12:24:40.079317+00:00",
+  "updated": "2026-12-16T14:21:39.835345+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+          "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+          "pubDate": "2026-12-16T12:54:08+00:00"
+        },
         {
           "title": "Rebuild the planet",
           "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
@@ -28,11 +33,6 @@
           "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
           "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
           "pubDate": "2026-12-16T06:26:32+00:00"
-        },
-        {
-          "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-          "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-          "pubDate": "2026-12-16T05:46:48+00:00"
         }
       ]
     },
