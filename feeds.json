@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-17T06:28:25.657301+00:00",
+  "updated": "2026-12-17T08:23:26.873254+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+          "pubDate": "2026-12-17T08:01:26+00:00"
+        },
+        {
+          "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+          "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+          "pubDate": "2026-12-17T07:14:15+00:00"
+        },
         {
           "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
@@ -23,16 +33,6 @@
           "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
           "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
           "pubDate": "2026-12-16T17:00:55+00:00"
-        },
-        {
-          "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-          "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-          "pubDate": "2026-12-16T16:56:17+00:00"
-        },
-        {
-          "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-          "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-          "pubDate": "2026-12-16T15:16:11+00:00"
         }
       ]
     },
