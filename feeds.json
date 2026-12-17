@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-17T20:20:58.210241+00:00",
+  "updated": "2026-12-17T22:20:52.370716+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+          "pubDate": "2026-12-17T19:48:21+00:00"
+        },
         {
           "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
           "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
@@ -28,11 +33,6 @@
           "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
           "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
           "pubDate": "2026-12-17T13:51:19+00:00"
-        },
-        {
-          "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-          "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-          "pubDate": "2026-12-17T12:57:41+00:00"
         }
       ]
     },
