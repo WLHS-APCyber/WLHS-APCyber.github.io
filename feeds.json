@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T16:21:42.293220+00:00",
+  "updated": "2026-12-17T18:21:22.021943+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
         {
-          "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+          "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
           "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
           "pubDate": "2026-12-17T14:55:00+00:00"
         },
