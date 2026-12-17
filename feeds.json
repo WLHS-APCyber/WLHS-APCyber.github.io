@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-16T20:20:42.431172+00:00",
+  "updated": "2026-12-17T06:28:25.657301+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+          "pubDate": "2026-12-17T05:16:22+00:00"
+        },
         {
           "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
           "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
@@ -28,11 +33,6 @@
           "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
           "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
           "pubDate": "2026-12-16T15:16:11+00:00"
-        },
-        {
-          "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-          "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-          "pubDate": "2026-12-16T12:54:08+00:00"
         }
       ]
     },
