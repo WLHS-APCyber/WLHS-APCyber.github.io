@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-17T14:21:28.729935+00:00",
+  "updated": "2026-12-17T16:21:42.293220+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+          "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+          "pubDate": "2026-12-17T14:55:00+00:00"
+        },
+        {
+          "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+          "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+          "pubDate": "2026-12-17T14:49:19+00:00"
+        },
+        {
+          "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+          "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+          "pubDate": "2026-12-17T14:24:20+00:00"
+        },
+        {
+          "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+          "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+          "pubDate": "2026-12-17T13:51:19+00:00"
+        },
         {
           "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
           "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
@@ -13,26 +33,6 @@
           "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
           "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
           "pubDate": "2026-12-17T12:40:00+00:00"
-        },
-        {
-          "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-          "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-          "pubDate": "2026-12-17T11:30:39+00:00"
-        },
-        {
-          "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-          "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-          "pubDate": "2026-12-17T08:47:35+00:00"
-        },
-        {
-          "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-          "pubDate": "2026-12-17T08:36:28+00:00"
-        },
-        {
-          "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-          "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-          "pubDate": "2026-12-17T08:30:11+00:00"
         }
       ]
     },
