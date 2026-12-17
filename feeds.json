@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-17T10:21:15.377006+00:00",
+  "updated": "2026-12-17T14:21:28.729935+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+          "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+          "pubDate": "2026-12-17T12:57:41+00:00"
+        },
+        {
+          "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+          "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+          "pubDate": "2026-12-17T12:40:00+00:00"
+        },
+        {
+          "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+          "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+          "pubDate": "2026-12-17T11:30:39+00:00"
+        },
         {
           "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
           "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
@@ -18,21 +33,6 @@
           "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
           "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
           "pubDate": "2026-12-17T08:30:11+00:00"
-        },
-        {
-          "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-          "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-          "pubDate": "2026-12-17T08:01:26+00:00"
-        },
-        {
-          "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-          "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-          "pubDate": "2026-12-17T07:14:15+00:00"
-        },
-        {
-          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-          "pubDate": "2026-12-17T05:16:22+00:00"
         }
       ]
     },
