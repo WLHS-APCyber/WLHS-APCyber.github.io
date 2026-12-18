@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-18T06:27:36.949685+00:00",
+  "updated": "2026-12-18T08:22:42.445294+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+          "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+          "pubDate": "2026-12-18T06:04:58+00:00"
+        },
+        {
+          "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+          "pubDate": "2026-12-18T06:00:54+00:00"
+        },
         {
           "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
           "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -23,16 +33,6 @@
           "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
           "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
           "pubDate": "2026-12-17T19:48:21+00:00"
-        },
-        {
-          "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-          "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-          "pubDate": "2026-12-17T18:55:47+00:00"
-        },
-        {
-          "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-          "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-          "pubDate": "2026-12-17T14:55:00+00:00"
         }
       ]
     },
