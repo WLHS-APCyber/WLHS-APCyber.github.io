@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-18T12:24:31.008159+00:00",
+  "updated": "2026-12-18T14:21:40.620008+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+          "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "pubDate": "2026-12-18T12:02:23+00:00"
+        },
+        {
+          "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+          "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+          "pubDate": "2026-12-18T11:37:38+00:00"
+        },
+        {
+          "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+          "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+          "pubDate": "2026-12-18T11:25:19+00:00"
+        },
         {
           "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
           "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
@@ -18,21 +33,6 @@
           "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
           "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
           "pubDate": "2026-12-18T06:04:58+00:00"
-        },
-        {
-          "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-          "pubDate": "2026-12-18T06:00:54+00:00"
-        },
-        {
-          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-          "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-          "pubDate": "2026-12-18T05:21:43+00:00"
-        },
-        {
-          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-          "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-          "pubDate": "2026-12-18T05:21:26+00:00"
         }
       ]
     },
