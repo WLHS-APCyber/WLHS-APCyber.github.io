@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:20:46.473907+00:00",
+  "updated": "2026-12-20T08:21:42.959443+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -40,6 +40,11 @@
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
         {
+          "title": "Nestlé - 1,048,287 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/Nestle",
+          "pubDate": "2026-12-20T07:18:08+00:00"
+        },
+        {
           "title": "Fnatic - 269,727 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Fnatic",
           "pubDate": "2026-12-12T15:59:56+00:00"
@@ -63,11 +68,6 @@
           "title": "BreachForums (2026) - 711,462 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/BreachForums2026",
           "pubDate": "2026-12-02T06:50:23+00:00"
-        },
-        {
-          "title": "ARTE - 576,724 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/ARTE",
-          "pubDate": "2026-12-02T05:03:09+00:00"
         }
       ]
     }
