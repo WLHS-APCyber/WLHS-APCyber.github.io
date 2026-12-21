@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-21T08:26:46.546838+00:00",
+  "updated": "2026-12-21T12:25:52.517437+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+          "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+          "pubDate": "2026-12-21T11:30:25+00:00"
+        },
+        {
+          "title": "Your Post-Quantum Migration Needs Five Deadlines",
+          "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+          "pubDate": "2026-12-21T11:30:00+00:00"
+        },
         {
           "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
           "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
@@ -23,16 +33,6 @@
           "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
           "pubDate": "2026-12-19T06:49:06+00:00"
-        },
-        {
-          "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-          "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-          "pubDate": "2026-12-18T17:45:31+00:00"
-        },
-        {
-          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-          "pubDate": "2026-12-18T17:44:35+00:00"
         }
       ]
     },
