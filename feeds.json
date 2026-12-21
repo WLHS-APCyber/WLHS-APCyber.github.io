@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-20T08:21:42.959443+00:00",
+  "updated": "2026-12-21T08:26:46.546838+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+          "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+          "pubDate": "2026-12-21T07:27:23+00:00"
+        },
         {
           "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
           "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -28,11 +33,6 @@
           "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
           "pubDate": "2026-12-18T17:44:35+00:00"
-        },
-        {
-          "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-          "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-          "pubDate": "2026-12-18T12:02:23+00:00"
         }
       ]
     },
