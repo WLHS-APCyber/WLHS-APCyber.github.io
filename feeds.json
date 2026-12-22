@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-22T16:22:23.342228+00:00",
+  "updated": "2026-12-22T18:22:58.961556+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+          "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+          "pubDate": "2026-12-22T17:42:41+00:00"
+        },
+        {
+          "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+          "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+          "pubDate": "2026-12-22T17:31:20+00:00"
+        },
         {
           "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
           "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
@@ -23,16 +33,6 @@
           "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
           "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
           "pubDate": "2026-12-22T08:51:20+00:00"
-        },
-        {
-          "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-          "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-          "pubDate": "2026-12-22T07:33:08+00:00"
-        },
-        {
-          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-          "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-          "pubDate": "2026-12-22T02:39:40+00:00"
         }
       ]
     },
