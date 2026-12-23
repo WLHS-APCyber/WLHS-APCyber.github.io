@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-23T14:22:07.718179+00:00",
+  "updated": "2026-12-23T16:21:49.800176+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+          "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+          "pubDate": "2026-12-23T15:43:25+00:00"
+        },
+        {
+          "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+          "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+          "pubDate": "2026-12-23T15:29:06+00:00"
+        },
         {
           "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
           "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
@@ -23,16 +33,6 @@
           "title": "Why Helpdesk Verification Has to Work Both Ways",
           "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
           "pubDate": "2026-12-23T11:43:04+00:00"
-        },
-        {
-          "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-          "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-          "pubDate": "2026-12-23T11:41:17+00:00"
-        },
-        {
-          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-          "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-          "pubDate": "2026-12-23T10:00:46+00:00"
         }
       ]
     },
