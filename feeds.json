@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-23T20:21:26.889074+00:00",
+  "updated": "2026-12-23T22:21:05.321427+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+          "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+          "pubDate": "2026-12-23T19:36:16+00:00"
+        },
         {
           "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
           "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -28,11 +33,6 @@
           "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
           "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
           "pubDate": "2026-12-23T12:56:04+00:00"
-        },
-        {
-          "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-          "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-          "pubDate": "2026-12-23T12:16:48+00:00"
         }
       ]
     },
