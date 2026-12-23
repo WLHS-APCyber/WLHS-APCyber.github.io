@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-22T18:22:58.961556+00:00",
+  "updated": "2026-12-23T08:23:53.086256+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+          "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+          "pubDate": "2026-12-23T08:21:46+00:00"
+        },
+        {
+          "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+          "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+          "pubDate": "2026-12-23T08:06:55+00:00"
+        },
         {
           "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
           "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
@@ -23,16 +33,6 @@
           "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
           "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
           "pubDate": "2026-12-22T12:01:04+00:00"
-        },
-        {
-          "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-          "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-          "pubDate": "2026-12-22T12:00:00+00:00"
-        },
-        {
-          "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-          "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-          "pubDate": "2026-12-22T08:51:20+00:00"
         }
       ]
     },
