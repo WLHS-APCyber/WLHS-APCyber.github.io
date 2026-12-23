@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-23T16:21:49.800176+00:00",
+  "updated": "2026-12-23T18:23:50.474480+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+          "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+          "pubDate": "2026-12-23T16:50:51+00:00"
+        },
+        {
+          "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+          "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+          "pubDate": "2026-12-23T16:09:00+00:00"
+        },
         {
           "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
           "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -23,16 +33,6 @@
           "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
           "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
           "pubDate": "2026-12-23T12:16:48+00:00"
-        },
-        {
-          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-          "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-          "pubDate": "2026-12-23T12:09:21+00:00"
-        },
-        {
-          "title": "Why Helpdesk Verification Has to Work Both Ways",
-          "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-          "pubDate": "2026-12-23T11:43:04+00:00"
         }
       ]
     },
