@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:23:50.474480+00:00",
+  "updated": "2026-12-23T20:21:26.889074+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -40,6 +40,11 @@
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
         {
+          "title": "Stanley Black & Decker - 4,571,203 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+          "pubDate": "2026-12-23T18:38:13+00:00"
+        },
+        {
           "title": "Nestlé - 1,048,287 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Nestle",
           "pubDate": "2026-12-20T07:18:08+00:00"
@@ -63,11 +68,6 @@
           "title": "LifeStance - 1,683,676 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/LifeStance",
           "pubDate": "2026-12-02T20:04:17+00:00"
-        },
-        {
-          "title": "BreachForums (2026) - 711,462 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/BreachForums2026",
-          "pubDate": "2026-12-02T06:50:23+00:00"
         }
       ]
     }
