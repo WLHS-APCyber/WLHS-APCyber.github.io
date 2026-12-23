@@ -1,9 +1,24 @@
 {
-  "updated": "2026-12-23T12:26:14.602857+00:00",
+  "updated": "2026-12-23T14:22:07.718179+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+          "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+          "pubDate": "2026-12-23T12:56:04+00:00"
+        },
+        {
+          "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+          "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+          "pubDate": "2026-12-23T12:16:48+00:00"
+        },
+        {
+          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+          "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "pubDate": "2026-12-23T12:09:21+00:00"
+        },
         {
           "title": "Why Helpdesk Verification Has to Work Both Ways",
           "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
@@ -18,21 +33,6 @@
           "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
           "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
           "pubDate": "2026-12-23T10:00:46+00:00"
-        },
-        {
-          "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-          "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-          "pubDate": "2026-12-23T08:21:46+00:00"
-        },
-        {
-          "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-          "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-          "pubDate": "2026-12-23T08:06:55+00:00"
-        },
-        {
-          "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-          "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-          "pubDate": "2026-12-22T17:42:41+00:00"
         }
       ]
     },
