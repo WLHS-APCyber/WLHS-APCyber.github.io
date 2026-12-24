@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T18:22:49.073849+00:00",
+  "updated": "2026-12-24T20:21:25.202263+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
         {
-          "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
           "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
           "pubDate": "2026-12-24T16:02:30+00:00"
         },
