@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-24T06:29:27.579343+00:00",
+  "updated": "2026-12-24T08:24:38.090584+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+          "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+          "pubDate": "2026-12-24T06:32:03+00:00"
+        },
         {
           "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
@@ -28,11 +33,6 @@
           "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
           "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
           "pubDate": "2026-12-23T15:43:25+00:00"
-        },
-        {
-          "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-          "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-          "pubDate": "2026-12-23T15:29:06+00:00"
         }
       ]
     },
