@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:21:32.580146+00:00",
+  "updated": "2026-12-24T18:22:49.073849+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -40,6 +40,11 @@
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
         {
+          "title": "CCIJP - 84,944 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/CCIJP",
+          "pubDate": "2026-12-24T16:26:38+00:00"
+        },
+        {
           "title": "Stanley Black & Decker - 4,571,203 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
           "pubDate": "2026-12-23T18:38:13+00:00"
@@ -63,11 +68,6 @@
           "title": "DoorDash (2026) - 273,905,108 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/DoorDash2026",
           "pubDate": "2026-12-07T06:46:10+00:00"
-        },
-        {
-          "title": "LifeStance - 1,683,676 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/LifeStance",
-          "pubDate": "2026-12-02T20:04:17+00:00"
         }
       ]
     }
