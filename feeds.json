@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-24T08:24:38.090584+00:00",
+  "updated": "2026-12-24T10:21:58.851645+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+          "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+          "pubDate": "2026-12-24T09:24:19+00:00"
+        },
+        {
+          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+          "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "pubDate": "2026-12-24T09:24:16+00:00"
+        },
         {
           "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
           "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
@@ -23,16 +33,6 @@
           "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
           "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
           "pubDate": "2026-12-23T16:50:51+00:00"
-        },
-        {
-          "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-          "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-          "pubDate": "2026-12-23T16:09:00+00:00"
-        },
-        {
-          "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-          "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-          "pubDate": "2026-12-23T15:43:25+00:00"
         }
       ]
     },
