@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-25T18:23:06.468604+00:00",
+  "updated": "2026-12-25T20:20:59.751584+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "pubDate": "2026-12-25T18:28:52+00:00"
+        },
         {
           "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
           "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
@@ -28,11 +33,6 @@
           "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
           "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
           "pubDate": "2026-12-25T06:53:34+00:00"
-        },
-        {
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-          "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-          "pubDate": "2026-12-25T06:09:38+00:00"
         }
       ]
     },
