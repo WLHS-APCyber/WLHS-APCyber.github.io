@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-24T20:21:25.202263+00:00",
+  "updated": "2026-12-25T06:29:57.477643+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+          "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+          "pubDate": "2026-12-25T06:09:38+00:00"
+        },
+        {
+          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+          "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+          "pubDate": "2026-12-25T05:46:28+00:00"
+        },
         {
           "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
           "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -23,16 +33,6 @@
           "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
           "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
           "pubDate": "2026-12-24T09:24:19+00:00"
-        },
-        {
-          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-          "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-          "pubDate": "2026-12-24T09:24:16+00:00"
-        },
-        {
-          "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-          "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-          "pubDate": "2026-12-24T06:32:03+00:00"
         }
       ]
     },
