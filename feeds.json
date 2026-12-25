@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-25T06:29:57.477643+00:00",
+  "updated": "2026-12-25T08:23:27.512719+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+          "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+          "pubDate": "2026-12-25T06:53:34+00:00"
+        },
         {
           "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
           "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -28,11 +33,6 @@
           "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
           "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
           "pubDate": "2026-12-24T14:06:20+00:00"
-        },
-        {
-          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-          "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-          "pubDate": "2026-12-24T09:24:19+00:00"
         }
       ]
     },
