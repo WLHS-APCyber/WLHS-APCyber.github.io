@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-26T08:21:33.188498+00:00",
+  "updated": "2026-12-26T10:20:53.299695+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+          "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+          "pubDate": "2026-12-26T08:47:44+00:00"
+        },
         {
           "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
           "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
@@ -28,11 +33,6 @@
           "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
           "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
           "pubDate": "2026-12-25T15:53:47+00:00"
-        },
-        {
-          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-          "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-          "pubDate": "2026-12-25T10:01:01+00:00"
         }
       ]
     },
