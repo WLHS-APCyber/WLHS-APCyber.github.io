@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-25T20:20:59.751584+00:00",
+  "updated": "2026-12-26T00:37:41.625846+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+          "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+          "pubDate": "2026-12-25T22:10:54+00:00"
+        },
         {
           "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
           "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -28,11 +33,6 @@
           "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
           "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
           "pubDate": "2026-12-25T09:15:38+00:00"
-        },
-        {
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "pubDate": "2026-12-25T06:53:34+00:00"
         }
       ]
     },
