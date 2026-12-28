@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOC Field Guide — AP Cybersecurity</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Page-only styles. Every class starts with fg- so nothing else on the site changes. */
+.fg-tools{background:var(--paper-card);border:1px solid var(--paper-dark);padding:1rem 1.2rem;margin-bottom:2.5rem}
+.fg-tools label{display:block;font-weight:700;margin-bottom:.4rem}
+.fg-tools input{width:100%;font:1rem var(--body);padding:.7rem .8rem;border:2px solid var(--ink);border-radius:var(--radius);background:#fff;color:var(--ink)}
+.fg-tools input:focus-visible,.fg-nav a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+#fg-count{margin:.5rem 0 0;min-height:1.5em;color:var(--ink-soft)}
+.fg-nav{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem}
+.fg-nav a{padding:.35rem 0;color:var(--teal);font-weight:600}
+.fg-sec{margin-bottom:3.2rem}
+.fg-sec,.fg-item{scroll-margin-top:5rem}
+.fg-sec h2{font-family:var(--display);font-weight:400;font-size:1.7rem;margin:0 0 1rem;padding-bottom:.4rem;border-bottom:2px solid var(--ink)}
+.fg-sec h3{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.fg-sec code{font-family:var(--mono);font-size:1em;overflow-wrap:anywhere}
+.fg-sec p{max-width:70ch}
+.fg-line{list-style:none;margin:1rem 0;padding:1.2rem;background:var(--scanner-bg);color:var(--scanner-ink);display:grid;grid-template-columns:repeat(6,auto);gap:1rem}
+.fg-line code{display:block;color:var(--scanner-mono);font-weight:700;font-size:1.05rem;padding-bottom:.4rem;margin-bottom:.4rem;border-bottom:1px solid currentColor}
+.fg-line span{font-size:.9rem}
+.fg-ask{padding-left:1.4rem;max-width:70ch}.fg-ask li{margin-bottom:.4rem}
+.fg-terms{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.5rem}
+.fg-terms div{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.fg-terms dt{font-weight:700}.fg-terms dd{margin:.15rem 0 0}
+.fg-table th code{white-space:nowrap}
+.fg-table{width:100%;border-collapse:collapse;background:var(--paper-card);border:1px solid var(--paper-dark)}
+.fg-table th,.fg-table td{text-align:left;vertical-align:top;padding:.7rem .9rem;border-bottom:1px solid var(--line)}
+.fg-table th code{overflow-wrap:normal}
+.fg-table thead th{background:var(--ink);color:var(--paper-card)}
+.fg-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin-top:1.2rem}
+.fg-card{background:var(--paper-card);border:1px solid var(--paper-dark);padding:1.1rem 1.3rem}
+.fg-card h3{margin:0 0 .4rem;font-size:1.2rem}.fg-card p{margin:0 0 .8rem}
+.fg-card dl{margin:0}.fg-card dt{font-weight:700;color:var(--teal)}.fg-card dd{margin:0 0 .6rem}
+.fg-item:target{background:var(--teal-wash)}
+.fg-frame{background:var(--teal-wash);padding:1rem 1.2rem}
+.fg-item[hidden],.fg-sec[hidden]{display:none!important}
+@media(max-width:760px){
+  .fg-terms,.fg-cards{grid-template-columns:minmax(0,1fr)}
+  .fg-line{grid-template-columns:minmax(0,1fr)}
+  .fg-line code{border:0;margin:0;padding:0}
+  .fg-table thead{display:none}.fg-table tr{display:block;padding:.7rem .9rem;border-bottom:1px solid var(--line)}
+  .fg-table th,.fg-table td{display:block;border:0;padding:.1rem 0}
+  .fg-table td::before{content:attr(data-l) ": ";font-weight:700}
+}
+@media print{.topbar,.fg-tools,.back-link{display:none}.fg-card,.fg-item{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="brand" href="index.html">Case Files <span class="tag">AP CYBER</span></a>
+  <nav class="topnav">
+    <a href="index.html">Home</a>
+    <a href="/cyber-labs/">Labs</a>
+  </nav>
+</div>
+
+<main class="shell">
+
+<a class="back-link" href="index.html">&larr; Back to course home</a>
+
+<div class="hero">
+  <h1 class="title">SOC field guide</h1>
+  <p class="lede">Keep this open while you work on a SOC report. You don't need any networking experience to use it. Look up what you don't recognize, then decide what the evidence shows.</p>
+</div>
+
+<div class="fg-tools">
+  <label for="fg-search">Search for a term, label, or port</label>
+  <input id="fg-search" type="search" placeholder="Try ARP, 443, or broadcast" autocomplete="off">
+  <p id="fg-count" aria-live="polite"></p>
+  <nav class="fg-nav" aria-label="Sections">
+    <a href="#read">Read a log line</a>
+    <a href="#basics">Networking basics</a>
+    <a href="#logs">Log labels</a>
+    <a href="#ports">Common ports</a>
+    <a href="#attacks">Common attacks</a>
+    <a href="#defense">Defense and detection</a>
+    <a href="#actions">Recommended actions</a>
+    <a href="#respond">Write your response</a>
+  </nav>
+</div>
+
+<section class="fg-sec" id="read">
+<h2>Read a log line</h2>
+<p>Each line records one event. Read it left to right.</p>
+<ol class="fg-line" aria-label="Sample firewall log line, explained">
+  <li><code>14</code><span>Line number. Cite this as evidence.</span></li>
+  <li><code>09:41:07</code><span>Time, on a 24-hour clock</span></li>
+  <li><code>FW</code><span>Which system recorded it (here, the firewall)</span></li>
+  <li><code>DENY</code><span>What happened</span></li>
+  <li><code>203.0.113.24</code><span>Source: where it came from</span></li>
+  <li><code>&rarr; 10.20.0.12:22</code><span>Destination IP address, then port 22</span></li>
+</ol>
+<p><b>In plain words:</b> at 9:41 AM, the firewall blocked an outside device from reaching port 22 on an internal device.</p>
+<h3>Four questions to ask</h3>
+<ol class="fg-ask">
+  <li>What is normal here, and which lines don't fit?</li>
+  <li>Do any lines share an IP address, MAC address, user, or time?</li>
+  <li>Is there a harmless explanation? Check the asset note.</li>
+  <li>What can the log <em>not</em> tell me? It may identify a device without proving who was using it.</li>
+</ol>
+</section>
+
+<section class="fg-sec" id="basics">
+<h2>Networking basics</h2>
+<dl class="fg-terms">
+  <div class="fg-item" id="ip-address"><dt>IP address</dt><dd>A device's address on a network, like <code>10.20.0.45</code>. It can change when a device reconnects.</dd></div>
+  <div class="fg-item" id="private-and-public-ip"><dt>Private and public IP</dt><dd>Addresses starting with <code>10.</code>, <code>192.168.</code>, or <code>172.16.</code> through <code>172.31.</code> are private, meaning inside an organization or home. Most others are public, meaning out on the internet.</dd></div>
+  <div class="fg-item" id="mac-address"><dt>MAC address</dt><dd>The hardware ID of a device's network connection, like <code>3c:52:82:4f:10:aa</code>. It normally stays the same, but an adversary can fake it. Faking one is called MAC spoofing.</dd></div>
+  <div class="fg-item" id="port"><dt>Port</dt><dd>A number that says which service the traffic is for. If the IP address is the building, the port is the room number.</dd></div>
+  <div class="fg-item" id="protocol"><dt>Protocol</dt><dd>An agreed set of rules for a kind of communication, such as HTTPS for web pages.</dd></div>
+  <div class="fg-item" id="tcp-and-udp"><dt>TCP and UDP</dt><dd>Two ways to carry data. TCP sets up a connection and checks that data arrived. UDP just sends it, which is faster.</dd></div>
+  <div class="fg-item" id="switch"><dt>Switch</dt><dd>Connects devices inside one local network. It uses MAC addresses to send data to the right device.</dd></div>
+  <div class="fg-item" id="router-default-gateway"><dt>Router / default gateway</dt><dd>The device that connects a local network to other networks. Traffic headed to the internet passes through it.</dd></div>
+  <div class="fg-item" id="lan"><dt>LAN (local area network)</dt><dd>The devices connected together in one place, such as a warehouse or an office.</dd></div>
+  <div class="fg-item" id="broadcast-address"><dt>Broadcast address</dt><dd>A special address that reaches every device on the local network at once. It often ends in <code>.255</code>.</dd></div>
+  <div class="fg-item" id="access-point"><dt>Access point (AP)</dt><dd>The device that provides Wi-Fi. Its network name is the SSID. Its own hardware ID is the BSSID.</dd></div>
+  <div class="fg-item" id="subnet"><dt>Subnet</dt><dd>A smaller section of a network. In <code>10.20.0.0/24</code>, the <code>/24</code> means every address starting with <code>10.20.0.</code> belongs to it.</dd></div>
+</dl>
+</section>
+
+<section class="fg-sec" id="logs">
+<h2>Log labels</h2>
+<table class="fg-table ">
+  <thead><tr><th scope="col">Label</th><th scope="col">What it does</th><th scope="col">What it can show you</th></tr></thead>
+  <tbody>
+    <tr class="fg-item"><th scope="row"><code>DHCP</code></th><td data-l="What it does">Hands out IP addresses to devices as they join.</td><td data-l="What it can show you">Which device had an IP address at a certain time</td></tr>
+    <tr class="fg-item"><th scope="row"><code>ARP</code></th><td data-l="What it does">Matches an IP address to a MAC address on the local network. “10.20.0.8 is-at …” means “that IP belongs to this MAC.”</td><td data-l="What it can show you">Whether a different device starts claiming the same IP</td></tr>
+    <tr class="fg-item"><th scope="row"><code>DNS</code></th><td data-l="What it does">Turns a website name into an IP address.</td><td data-l="What it can show you">Which sites a device looked up, and where it was sent</td></tr>
+    <tr class="fg-item"><th scope="row"><code>ICMP</code></th><td data-l="What it does">Carries network test messages, such as ping.</td><td data-l="What it can show you">Whether there are far more requests than normal</td></tr>
+    <tr class="fg-item"><th scope="row"><code>AUTH</code></th><td data-l="What it does">Records login attempts.</td><td data-l="What it can show you">Who logged in, from where, when, and how many tries failed</td></tr>
+    <tr class="fg-item"><th scope="row"><code>FW</code></th><td data-l="What it does">Records traffic the firewall allowed or denied.</td><td data-l="What it can show you">Source, destination, port, and which rule was used</td></tr>
+    <tr class="fg-item"><th scope="row"><code>WIFI</code></th><td data-l="What it does">Records wireless networks and connections.</td><td data-l="What it can show you">Unknown access points and look-alike network names</td></tr>
+    <tr class="fg-item"><th scope="row"><code>SWITCH</code></th><td data-l="What it does">Records activity on physical network ports.</td><td data-l="What it can show you">New devices, or many MAC addresses on one port</td></tr>
+  </tbody>
+</table>
+</section>
+
+<section class="fg-sec" id="ports">
+<h2>Common ports</h2>
+<p>A port number is a clue, not proof. Any service can be set up on a different port.</p>
+<table class="fg-table ">
+  <thead><tr><th scope="col">Port</th><th scope="col">Service</th><th scope="col">Used for</th></tr></thead>
+  <tbody>
+    <tr class="fg-item"><th scope="row"><code>22</code></th><td data-l="Service">SSH</td><td data-l="Used for">Secure remote control of a computer</td></tr>
+    <tr class="fg-item"><th scope="row"><code>25</code></th><td data-l="Service">SMTP</td><td data-l="Used for">Sending email</td></tr>
+    <tr class="fg-item"><th scope="row"><code>53</code></th><td data-l="Service">DNS</td><td data-l="Used for">Looking up website names</td></tr>
+    <tr class="fg-item"><th scope="row"><code>67, 68</code></th><td data-l="Service">DHCP</td><td data-l="Used for">Handing out IP addresses</td></tr>
+    <tr class="fg-item"><th scope="row"><code>80</code></th><td data-l="Service">HTTP</td><td data-l="Used for">Web pages, not encrypted</td></tr>
+    <tr class="fg-item"><th scope="row"><code>443</code></th><td data-l="Service">HTTPS</td><td data-l="Used for">Web pages, encrypted</td></tr>
+    <tr class="fg-item"><th scope="row"><code>445</code></th><td data-l="Service">SMB</td><td data-l="Used for">Windows file sharing</td></tr>
+    <tr class="fg-item"><th scope="row"><code>3389</code></th><td data-l="Service">RDP</td><td data-l="Used for">Remote control of a Windows desktop</td></tr>
+  </tbody>
+</table>
+</section>
+
+<section class="fg-sec" id="attacks">
+<h2>Common attacks</h2>
+<p>Not every report is an attack. Some are mistakes or normal activity, so check “Could also be” before you decide.</p>
+<div class="fg-cards">
+  <article class="fg-card fg-item" id="arp-poisoning">
+    <h3>ARP poisoning</h3>
+    <p>An adversary sends false ARP messages so traffic meant for another device comes to them. This is a type of on-path attack.</p>
+    <dl>
+      <dt>Look for</dt><dd>One IP address is suddenly matched to a different MAC address.</dd>
+      <dt>Could also be</dt><dd>A replaced device, or an IP address that was reassigned.</dd>
+      <dt>Possible response</dt><dd>Check the gateway's ARP table and isolate the suspicious device.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="mac-flooding">
+    <h3>MAC flooding</h3>
+    <p>An adversary sends a switch frames from a huge number of fake MAC addresses. The switch may start sending everyone's traffic to every port, where it can be captured.</p>
+    <dl>
+      <dt>Look for</dt><dd>A surge of different MAC addresses, often on one switch port.</dd>
+      <dt>Could also be</dt><dd>Another switch or an access point plugged into that port.</dd>
+      <dt>Possible response</dt><dd>Shut off the port, then turn on port security to limit addresses.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="dns-poisoning">
+    <h3>DNS poisoning</h3>
+    <p>An adversary plants a fake DNS record so a real website name leads to a malicious site.</p>
+    <dl>
+      <dt>Look for</dt><dd>A known name leads to an unfamiliar IP address, or a website's traffic drops for no clear reason.</dd>
+      <dt>Could also be</dt><dd>The website moved to a new host.</dd>
+      <dt>Possible response</dt><dd>Compare the DNS record with the correct one, fix it, and warn users.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="smurf-attack">
+    <h3>Smurf attack</h3>
+    <p>An adversary sends ICMP requests to the broadcast address using the victim's address as the sender. Every device replies to the victim.</p>
+    <dl>
+      <dt>Look for</dt><dd>A sudden jump in ICMP requests sent to a broadcast address.</dd>
+      <dt>Could also be</dt><dd>An administrator testing the network, usually in small amounts.</dd>
+      <dt>Possible response</dt><dd>Block ICMP requests to the broadcast address.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="dos-and-ddos">
+    <h3>DoS and DDoS</h3>
+    <p>Overloading a system so real users can't reach it. In a DDoS, many devices attack at the same time.</p>
+    <dl>
+      <dt>Look for</dt><dd>A large traffic spike aimed at one target, along with slow or failed service.</dd>
+      <dt>Could also be</dt><dd>A sale, a big announcement, or a scheduled backup.</dd>
+      <dt>Possible response</dt><dd>Filter or limit the traffic and escalate.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="evil-twin">
+    <h3>Evil twin</h3>
+    <p>A fake Wi-Fi network with a name that copies or closely resembles a real one.</p>
+    <dl>
+      <dt>Look for</dt><dd>A look-alike SSID, or the right SSID with an unknown BSSID.</dd>
+      <dt>Could also be</dt><dd>A newly installed company access point.</dd>
+      <dt>Possible response</dt><dd>Locate the access point, shut it down, and warn users.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="rogue-access-point">
+    <h3>Rogue access point</h3>
+    <p>An unauthorized access point plugged into the organization's own network. It can let someone in without passing the firewall.</p>
+    <dl>
+      <dt>Look for</dt><dd>An unknown device on a switch port that starts offering Wi-Fi.</dd>
+      <dt>Could also be</dt><dd>An employee who added one for convenience. It is still a risk.</dd>
+      <dt>Possible response</dt><dd>Disable the switch port, then find and remove the device.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="jamming">
+    <h3>Jamming</h3>
+    <p>Flooding an area with radio signal so Wi-Fi stops working there.</p>
+    <dl>
+      <dt>Look for</dt><dd>Every wireless device in one area disconnects at once.</dd>
+      <dt>Could also be</dt><dd>A failed access point or a power problem.</dd>
+      <dt>Possible response</dt><dd>Scan for radio noise and find the source.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="network-scan">
+    <h3>Network scan</h3>
+    <p>Checking many addresses or ports to find a way in. It often comes before an attack.</p>
+    <dl>
+      <dt>Look for</dt><dd>One source tries many ports or many devices within a short time.</dd>
+      <dt>Could also be</dt><dd>An approved vulnerability scan by the security team.</dd>
+      <dt>Possible response</dt><dd>Confirm whether the scan was approved. If not, block the source.</dd>
+    </dl>
+  </article>
+  <article class="fg-card fg-item" id="password-attack">
+    <h3>Password attack</h3>
+    <p>Guessing or reusing passwords to get into accounts.</p>
+    <dl>
+      <dt>Look for</dt><dd>Many failures on one account, or one source trying many accounts. Look for a success afterward.</dd>
+      <dt>Could also be</dt><dd>A person who mistyped a password once or twice.</dd>
+      <dt>Possible response</dt><dd>Lock or reset affected accounts and block the source.</dd>
+    </dl>
+  </article>
+</div>
+</section>
+
+<section class="fg-sec" id="defense">
+<h2>Defense and detection</h2>
+<dl class="fg-terms">
+  <div class="fg-item" id="firewall"><dt>Firewall</dt><dd>Allows or denies traffic based on rules.</dd></div>
+  <div class="fg-item" id="acl"><dt>ACL (access control list)</dt><dd>The firewall's list of rules. Rules are checked from top to bottom, and the <b>first match wins</b>, so order matters.</dd></div>
+  <div class="fg-item" id="segmentation"><dt>Segmentation</dt><dd>Dividing a network into separate sections so a problem in one does not spread to the others.</dd></div>
+  <div class="fg-item" id="vlan"><dt>VLAN</dt><dd>A way to separate devices into different networks even when they share the same switch.</dd></div>
+  <div class="fg-item" id="screened-subnet"><dt>Screened subnet (DMZ)</dt><dd>A section between the internet and the private network. It holds public-facing systems such as a web server.</dd></div>
+  <div class="fg-item" id="port-security"><dt>Port security</dt><dd>A switch setting that limits which devices, or how many, can use a physical port.</dd></div>
+  <div class="fg-item" id="nids"><dt>NIDS</dt><dd>Network intrusion detection system. It watches traffic and <b>sends an alert</b>.</dd></div>
+  <div class="fg-item" id="nips"><dt>NIPS</dt><dd>Network intrusion prevention system. It watches traffic and can also <b>block</b> it.</dd></div>
+  <div class="fg-item" id="siem"><dt>SIEM</dt><dd>Collects logs from many sources and looks for patterns across them.</dd></div>
+  <div class="fg-item" id="signature-based-detection"><dt>Signature-based detection</dt><dd>Looks for matches to known attacks. It has few false alarms but can miss new attacks.</dd></div>
+  <div class="fg-item" id="anomaly-based-detection"><dt>Anomaly-based detection</dt><dd>Looks for activity that differs from normal. It can catch new attacks but has more false alarms.</dd></div>
+  <div class="fg-item" id="indicator-of-compromise"><dt>Indicator of compromise (IoC)</dt><dd>Evidence that a device or network may have been compromised.</dd></div>
+  <div class="fg-item" id="false-positive"><dt>False positive</dt><dd>An alert about activity that turns out to be harmless.</dd></div>
+  <div class="fg-item" id="false-negative"><dt>False negative</dt><dd>A real attack that did not set off an alert.</dd></div>
+</dl>
+</section>
+
+<section class="fg-sec" id="actions">
+<h2>Recommended actions</h2>
+<p>Choose the action that fits your evidence. Name the exact device, account, port, or rule.</p>
+<table class="fg-table ">
+  <thead><tr><th scope="col">Action</th><th scope="col">What it means</th><th scope="col">Use it when</th></tr></thead>
+  <tbody>
+    <tr class="fg-item"><th scope="row">Isolate</th><td data-l="What it means">Disconnect a device from the network so it can't affect others.</td><td data-l="Use it when">One device looks compromised</td></tr>
+    <tr class="fg-item"><th scope="row">Block</th><td data-l="What it means">Stop traffic from an address or to a port.</td><td data-l="Use it when">Harmful traffic has a clear source or target</td></tr>
+    <tr class="fg-item"><th scope="row">Disable a port or account</th><td data-l="What it means">Turn off the way in.</td><td data-l="Use it when">An unknown device is plugged in, or a login looks stolen</td></tr>
+    <tr class="fg-item"><th scope="row">Correct a setting</th><td data-l="What it means">Fix a firewall rule, network setting, or record.</td><td data-l="Use it when">The cause is a mistake, not an attacker</td></tr>
+    <tr class="fg-item"><th scope="row">Verify</th><td data-l="What it means">Check with the owner, a schedule, or another log.</td><td data-l="Use it when">There may be a normal explanation</td></tr>
+    <tr class="fg-item"><th scope="row">Escalate</th><td data-l="What it means">Send it to a senior analyst with your evidence.</td><td data-l="Use it when">The impact is serious or beyond your role</td></tr>
+    <tr class="fg-item"><th scope="row">Close as a false positive</th><td data-l="What it means">Record why the activity is harmless.</td><td data-l="Use it when">Evidence supports a normal explanation</td></tr>
+  </tbody>
+</table>
+</section>
+
+<section class="fg-sec" id="respond">
+<h2>Write your response</h2>
+<dl class="fg-terms">
+  <div class="fg-item"><dt>Verdict</dt><dd>What do you think happened? Is it an attack, a mistake, or a false alarm?</dd></div>
+  <div class="fg-item"><dt>Evidence</dt><dd>Cite at least two line numbers and explain what each one shows.</dd></div>
+  <div class="fg-item"><dt>Recommended action</dt><dd>What should happen first, and to which device, account, port, or rule?</dd></div>
+  <div class="fg-item"><dt>Confidence</dt><dd>Low, medium, or high. What else would you want to check?</dd></div>
+</dl>
+<p class="fg-frame"><b>Sentence starter:</b> “I think this is ___ because line ___ shows ___ and line ___ shows ___. First, I would ___.”</p>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  AP Cybersecurity — Case Files. Original scenario content — not affiliated with, endorsed by, or
+  sponsored by the College Board or CompTIA. AP® is a registered trademark of the College Board.
+</footer>
+
+<script>
+(function () {
+  const box = document.getElementById('fg-search');
+  const count = document.getElementById('fg-count');
+  const secs = [...document.querySelectorAll('.fg-sec')];
+  function run() {
+    const q = box.value.trim().toLowerCase();
+    let n = 0;
+    secs.forEach(function (s) {
+      let hits = 0;
+      s.querySelectorAll('.fg-item').forEach(function (el) {
+        const ok = !q || el.textContent.toLowerCase().includes(q);
+        el.hidden = !ok;
+        if (ok) hits++;
+      });
+      s.hidden = !!q && !hits;
+      n += hits;
+    });
+    count.textContent = !q ? '' : n ? n + (n === 1 ? ' match' : ' matches') : 'No matches. Try a shorter word.';
+  }
+  function clear() { if (box.value) { box.value = ''; run(); } }
+  box.addEventListener('input', run);
+  // Section links clear the search first, so the section is visible to jump to.
+  document.querySelectorAll('.fg-nav a').forEach(function (a) { a.addEventListener('click', clear); });
+})();
+</script>
+
+</body>
+</html>
