@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-28T04:24:57.046577+00:00",
+  "updated": "2026-12-28T06:39:05.124146+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+          "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+          "pubDate": "2026-12-28T05:46:55+00:00"
+        },
+        {
+          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "pubDate": "2026-12-28T04:34:56+00:00"
+        },
+        {
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "pubDate": "2026-12-28T04:16:20+00:00"
+        },
+        {
+          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+          "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+          "pubDate": "2026-12-28T03:49:24+00:00"
+        },
         {
           "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
           "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
@@ -13,26 +33,6 @@
           "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
           "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
           "pubDate": "2026-12-26T08:47:44+00:00"
-        },
-        {
-          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-          "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-          "pubDate": "2026-12-26T06:46:11+00:00"
-        },
-        {
-          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-          "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-          "pubDate": "2026-12-25T22:10:54+00:00"
-        },
-        {
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "pubDate": "2026-12-25T18:28:52+00:00"
-        },
-        {
-          "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-          "pubDate": "2026-12-25T17:19:21+00:00"
         }
       ]
     },
