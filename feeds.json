@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:22:10.649652+00:00",
+  "updated": "2026-12-28T16:22:02.102127+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -40,6 +40,11 @@
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
         {
+          "title": "Leaked.cx - 327,296 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/LeakedCx",
+          "pubDate": "2026-12-28T14:36:58+00:00"
+        },
+        {
           "title": "Mouvement Réformateur - 57,678 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/MR",
           "pubDate": "2026-12-28T12:28:49+00:00"
@@ -63,11 +68,6 @@
           "title": "Fnatic - 269,727 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Fnatic",
           "pubDate": "2026-12-12T15:59:56+00:00"
-        },
-        {
-          "title": "BreachForums (breached.st) - 330,428 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
-          "pubDate": "2026-12-10T22:12:44+00:00"
         }
       ]
     }
