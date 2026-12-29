@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:21:05.314971+00:00",
+  "updated": "2026-12-29T16:22:13.933424+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
@@ -20,7 +20,7 @@
           "pubDate": "2026-12-29T12:15:11+00:00"
         },
         {
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
           "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
           "pubDate": "2026-12-29T12:03:05+00:00"
         },
