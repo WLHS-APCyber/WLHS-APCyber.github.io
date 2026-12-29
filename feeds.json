@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-29T04:32:26.985060+00:00",
+  "updated": "2026-12-29T06:29:55.847819+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
         {
-          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-          "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-          "pubDate": "2026-12-29T03:01:25+00:00"
+          "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+          "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+          "pubDate": "2026-12-29T04:18:04+00:00"
         },
         {
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "pubDate": "2026-12-28T17:00:39+00:00"
+          "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+          "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+          "pubDate": "2026-12-29T04:07:44+00:00"
         },
         {
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "pubDate": "2026-12-28T16:27:40+00:00"
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "pubDate": "2026-12-29T03:48:40+00:00"
         },
         {
-          "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-          "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-          "pubDate": "2026-12-28T16:09:24+00:00"
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "pubDate": "2026-12-29T03:36:54+00:00"
         },
         {
-          "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-          "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-          "pubDate": "2026-12-28T16:04:50+00:00"
+          "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+          "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+          "pubDate": "2026-12-29T03:18:00+00:00"
         },
         {
-          "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-          "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-          "pubDate": "2026-12-28T15:47:05+00:00"
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "pubDate": "2026-12-29T03:17:05+00:00"
         }
       ]
     },
