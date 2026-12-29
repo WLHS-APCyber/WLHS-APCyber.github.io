@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-29T06:29:55.847819+00:00",
+  "updated": "2026-12-29T08:24:24.959801+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "pubDate": "2026-12-29T07:50:25+00:00"
+        },
         {
           "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
           "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
@@ -28,11 +33,6 @@
           "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
           "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
           "pubDate": "2026-12-29T03:18:00+00:00"
-        },
-        {
-          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-          "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-          "pubDate": "2026-12-29T03:17:05+00:00"
         }
       ]
     },
