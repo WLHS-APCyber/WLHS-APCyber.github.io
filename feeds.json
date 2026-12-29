@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-28T18:23:17.579270+00:00",
+  "updated": "2026-12-29T04:32:26.985060+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+          "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+          "pubDate": "2026-12-29T03:01:25+00:00"
+        },
         {
           "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
           "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
@@ -28,11 +33,6 @@
           "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
           "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
           "pubDate": "2026-12-28T15:47:05+00:00"
-        },
-        {
-          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-          "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-          "pubDate": "2026-12-28T05:46:55+00:00"
         }
       ]
     },
