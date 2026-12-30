@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-30T08:24:26.284446+00:00",
+  "updated": "2026-12-30T12:26:23.330323+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+          "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+          "pubDate": "2026-12-30T11:42:48+00:00"
+        },
         {
           "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
           "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
@@ -28,11 +33,6 @@
           "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
           "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
           "pubDate": "2026-12-29T16:11:45+00:00"
-        },
-        {
-          "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-          "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-          "pubDate": "2026-12-29T16:07:53+00:00"
         }
       ]
     },
