@@ -1,9 +1,19 @@
 {
-  "updated": "2026-12-30T12:26:23.330323+00:00",
+  "updated": "2026-12-30T16:20:43.800012+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "pubDate": "2026-12-30T15:18:58+00:00"
+        },
+        {
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "pubDate": "2026-12-30T15:07:26+00:00"
+        },
         {
           "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
           "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -23,22 +33,17 @@
           "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
           "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
           "pubDate": "2026-12-30T02:38:42+00:00"
-        },
-        {
-          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-          "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-          "pubDate": "2026-12-29T16:11:48+00:00"
-        },
-        {
-          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-          "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-          "pubDate": "2026-12-29T16:11:45+00:00"
         }
       ]
     },
     "hibp": {
       "url": "https://haveibeenpwned.com/feed/breaches/",
       "items": [
+        {
+          "title": "Vail Resorts - 8,945,406 breached accounts",
+          "link": "https://haveibeenpwned.com/Breach/Vail",
+          "pubDate": "2026-12-30T14:30:42+00:00"
+        },
         {
           "title": "Leaked.cx - 327,296 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/LeakedCx",
@@ -63,11 +68,6 @@
           "title": "Nestlé - 1,048,287 breached accounts",
           "link": "https://haveibeenpwned.com/Breach/Nestle",
           "pubDate": "2026-12-20T07:18:08+00:00"
-        },
-        {
-          "title": "Fnatic - 269,727 breached accounts",
-          "link": "https://haveibeenpwned.com/Breach/Fnatic",
-          "pubDate": "2026-12-12T15:59:56+00:00"
         }
       ]
     }
