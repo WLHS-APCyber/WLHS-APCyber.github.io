@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-29T18:24:26.773305+00:00",
+  "updated": "2026-12-30T04:23:15.868825+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+          "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+          "pubDate": "2026-12-30T02:38:42+00:00"
+        },
         {
           "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
           "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
@@ -28,11 +33,6 @@
           "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
           "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
           "pubDate": "2026-12-29T12:31:15+00:00"
-        },
-        {
-          "title": "A Defensive Framework to Mitigate Agentic Attacks",
-          "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-          "pubDate": "2026-12-29T12:15:11+00:00"
         }
       ]
     },
