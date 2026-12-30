@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-30T04:23:15.868825+00:00",
+  "updated": "2026-12-30T06:30:05.749224+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "pubDate": "2026-12-30T05:18:45+00:00"
+        },
         {
           "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
           "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
@@ -28,11 +33,6 @@
           "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
           "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
           "pubDate": "2026-12-29T12:46:39+00:00"
-        },
-        {
-          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-          "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-          "pubDate": "2026-12-29T12:31:15+00:00"
         }
       ]
     },
