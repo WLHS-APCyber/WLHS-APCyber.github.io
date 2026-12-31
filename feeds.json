@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-31T10:21:29.245392+00:00",
+  "updated": "2026-12-31T14:21:32.336362+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+          "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+          "pubDate": "2026-12-31T11:54:01+00:00"
+        },
         {
           "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
           "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
@@ -28,11 +33,6 @@
           "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
           "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
           "pubDate": "2026-12-31T01:18:44+00:00"
-        },
-        {
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "pubDate": "2026-12-31T01:14:13+00:00"
         }
       ]
     },
