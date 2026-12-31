@@ -1,9 +1,14 @@
 {
-  "updated": "2026-12-30T16:20:43.800012+00:00",
+  "updated": "2026-12-31T02:24:26.961942+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "pubDate": "2026-12-31T01:14:13+00:00"
+        },
         {
           "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
           "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
@@ -28,11 +33,6 @@
           "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
           "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
           "pubDate": "2026-12-30T05:18:45+00:00"
-        },
-        {
-          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-          "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-          "pubDate": "2026-12-30T02:38:42+00:00"
         }
       ]
     },
