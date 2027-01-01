@@ -1,9 +1,19 @@
 {
-  "updated": "2027-01-01T06:30:30.723192+00:00",
+  "updated": "2027-01-01T08:23:52.253486+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+          "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+          "pubDate": "2027-01-01T07:02:29+00:00"
+        },
+        {
+          "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+          "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+          "pubDate": "2027-01-01T06:54:38+00:00"
+        },
         {
           "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
           "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -23,16 +33,6 @@
           "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
           "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
           "pubDate": "2026-12-31T11:54:01+00:00"
-        },
-        {
-          "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-          "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-          "pubDate": "2026-12-31T08:51:31+00:00"
-        },
-        {
-          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-          "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-          "pubDate": "2026-12-31T08:48:35+00:00"
         }
       ]
     },
