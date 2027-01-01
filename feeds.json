@@ -1,9 +1,24 @@
 {
-  "updated": "2027-01-01T08:23:52.253486+00:00",
+  "updated": "2027-01-01T12:25:28.566699+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+          "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+          "pubDate": "2027-01-01T11:30:00+00:00"
+        },
+        {
+          "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+          "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+          "pubDate": "2027-01-01T11:20:28+00:00"
+        },
+        {
+          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+          "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "pubDate": "2027-01-01T10:32:44+00:00"
+        },
         {
           "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
           "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
@@ -18,21 +33,6 @@
           "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
           "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
           "pubDate": "2027-01-01T05:47:13+00:00"
-        },
-        {
-          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-          "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-          "pubDate": "2027-01-01T02:03:26+00:00"
-        },
-        {
-          "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-          "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-          "pubDate": "2026-12-31T15:17:26+00:00"
-        },
-        {
-          "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-          "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-          "pubDate": "2026-12-31T11:54:01+00:00"
         }
       ]
     },
