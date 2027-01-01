@@ -1,9 +1,14 @@
 {
-  "updated": "2027-01-01T02:25:00.670555+00:00",
+  "updated": "2027-01-01T06:30:30.723192+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+          "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+          "pubDate": "2027-01-01T05:47:13+00:00"
+        },
         {
           "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
           "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
@@ -28,11 +33,6 @@
           "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
           "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
           "pubDate": "2026-12-31T08:48:35+00:00"
-        },
-        {
-          "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-          "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-          "pubDate": "2026-12-31T08:34:19+00:00"
         }
       ]
     },
