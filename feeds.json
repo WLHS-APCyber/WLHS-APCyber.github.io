@@ -1,9 +1,14 @@
 {
-  "updated": "2027-01-01T12:25:28.566699+00:00",
+  "updated": "2027-01-02T04:21:39.401761+00:00",
   "feeds": {
     "hackernews": {
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "items": [
+        {
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "pubDate": "2027-01-02T01:52:58+00:00"
+        },
         {
           "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
           "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
@@ -28,11 +33,6 @@
           "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
           "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
           "pubDate": "2027-01-01T06:54:38+00:00"
-        },
-        {
-          "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-          "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-          "pubDate": "2027-01-01T05:47:13+00:00"
         }
       ]
     },
